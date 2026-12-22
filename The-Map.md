@@ -8,7 +8,7 @@ The **icon** shows what kind of structure it is, the **color** its tier: green 1
 
 There are ten kinds: Dungeons & Towers, Mineshafts, Trial Chambers, Monuments, Outposts, Mansions, Villages & Houses, Ruins, Ships and Other. Structures of other mods are sorted in by their name. If one is in the wrong place, a resource pack can change it, see [For pack makers](For-Pack-Makers#kinds-and-icons).
 
-A structure is discovered when its nearest part is within 64 blocks of you, in every direction. The server only looks into chunks that are already loaded and never loads or generates any for this. Buried treasures are never shown.
+A structure is discovered when its nearest part is within 64 blocks of you, measured in a straight line in every direction. So a walk on the surface does not reveal a city deep below your feet or a ship high above your head. The server looks again whenever you have moved a few blocks, only into chunks that are already loaded, and never loads or generates any for this. Buried treasures are never shown.
 
 Zoomed out, only the most important markers are left: not done before done, then the higher tier. Very far out there are none. *Markers When Zoomed Out* in the [[Configuration]] keeps them on the fullscreen map longer.
 

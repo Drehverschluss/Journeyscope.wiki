@@ -73,6 +73,8 @@ Use `"required": false` for structures of mods that may be missing. The tag alre
 }
 ```
 
+The files of all resource packs are merged, so your file only needs what you want to change.
+
 - **`words`** are searched in the structure id, for example `witch_circle` has the words `witch` and `circle`. Your words are added to the built-in ones. `"replace": true` inside a kind drops the ones from below.
 - **`icon`** is any texture, best with 16 x 16 pixels. It is colored by the tier, so a light icon works best. The built-in file uses the icons of the installed JourneyMap.
 - **`structures`** decides for single structures and goes first.
@@ -92,7 +94,7 @@ The kinds are fixed: `dungeons`, `mineshafts`, `trial_chambers`, `monuments`, `o
 }
 ```
 
-`min` is the lightest color, `max` and everything above it the darkest. `default` counts for all dimensions that are not listed. The built-in scale is 1 to 40, in the Nether 35 to 45 and in the End 55 to 70. That fits my modpack, so look at the levels in yours: hover over the map and read the number in the legend.
+`min` is the lightest color, `max` and everything above it the darkest. `default` counts for all dimensions that are not listed. The files of all resource packs are merged here too, and a higher pack overwrites single dimensions. The built-in scale is 1 to 40, in the Nether 35 to 45 and in the End 55 to 70. That fits my modpack, so look at the levels in yours: hover over the map and read the number in the legend.
 
 ## Names of structures
 

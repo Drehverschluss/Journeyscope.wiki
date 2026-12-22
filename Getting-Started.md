@@ -4,7 +4,7 @@
 
 1. NeoForge 21.1.265 or newer for Minecraft 1.21.1.
 2. JourneyMap 1.21.1-6.0.11 or newer on every client. A dedicated server does not need it.
-3. The Journeyscope jar on the **server and on every client**. In singleplayer you install it once.
+3. The Journeyscope jar (`journeyscope-neoforge-<version>+1.21.1.jar`) in the `mods` folder of the **server and on every client**. In singleplayer you install it once.
 4. Optional: [Dungeon Difficulty](https://www.curseforge.com/minecraft/mc-mods/dungeon-difficulty) for the tier of a structure, [Dynamic Difficulty](https://www.curseforge.com/minecraft/mc-mods/dynamic-difficulty-mod) for mob levels, Curios for the scanner slot. Journeyscope finds them by itself.
 
 ## First steps
@@ -40,4 +40,4 @@ You still get markers with names, kinds and depth, the legend, checking off, way
 
 The reason for the two bold lines: NeoForge refuses a client that does not know the items of the server. A dedicated server therefore only registers the scanner items once the scanners were on, and writes into the log at every start whether players need Journeyscope.
 
-Discoveries and check marks are saved on the server for each player, so they are still there when you play from another PC.
+Discoveries, check marks and mob levels are saved on the server for each player, in `<world>/journeyscope/<player id>.dat`. They are still there when you play from another PC, every player has their own, and the server only sends you yours.
