@@ -15,7 +15,7 @@ I built it mainly for my modpack [ImmersiveRPG & MineColonies](https://www.curse
 ## Quick start
 
 1. Install NeoForge 21.1.265 or newer for Minecraft 1.21.1, and JourneyMap 6.0.11 or newer on the client.
-2. Put the Journeyscope jar into the `mods` folder of the **server and of every client**. In singleplayer that is just your own `mods` folder.
+2. Download Journeyscope from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/journeyscope) and put the jar into the `mods` folder of the **server and of every client**. In singleplayer that is just your own `mods` folder.
 3. Walk around and open the map (J by default). See [Getting started](Getting-Started).
 
 ## Pages

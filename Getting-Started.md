@@ -4,7 +4,7 @@
 
 1. NeoForge 21.1.265 or newer for Minecraft 1.21.1.
 2. JourneyMap 1.21.1-6.0.11 or newer on every client. A dedicated server does not need it.
-3. The Journeyscope jar (`journeyscope-neoforge-<version>+1.21.1.jar`) in the `mods` folder of the **server and on every client**. In singleplayer you install it once.
+3. The Journeyscope jar from [CurseForge](https://www.curseforge.com/minecraft/mc-mods/journeyscope) (`journeyscope-neoforge-<version>+1.21.1.jar`) in the `mods` folder of the **server and on every client**. In singleplayer you install it once.
 4. Optional: [Dungeon Difficulty](https://www.curseforge.com/minecraft/mc-mods/dungeon-difficulty) for the tier of a structure, [Dynamic Difficulty](https://www.curseforge.com/minecraft/mc-mods/dynamic-difficulty-mod) for mob levels, Curios for the scanner slot. Journeyscope finds them by itself.
 
 ## First steps
